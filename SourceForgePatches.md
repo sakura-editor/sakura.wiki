@@ -1,7 +1,7 @@
 [SourceForgeに上がっているパッチ(PatchUnicode)](https://sourceforge.net/p/sakura-editor/patchunicode/) を整理したもの。  
 ひとつひとつ精査して必要なものは GitHub 側にも取り込んでいく予定。
 
-|Patch No.|Summary|Ticket No.|Pull Request No.|Status|Owner|Created|Updated|
+|Patch No.|Summary|Issue No.|Pull Request No.|Status|Owner|Created|Updated|
 | :--- |  :--- |  :--- |  :--- |  :--- |  :--- |  :--- |  :--- | 
 |[1117](https://sourceforge.net/p/sakura-editor/patchunicode/1117/)|CShareData::InitShareData を整理して次の変更にそなえます。|||open||2018/4/24|2018/4/24|
 |[1116](https://sourceforge.net/p/sakura-editor/patchunicode/1116/)|CFileNameManager::GetIniFileName の問題含みの仕様を正します。|||open||2018/4/24|2018/4/24|
@@ -59,7 +59,7 @@
 |[1015](https://sourceforge.net/p/sakura-editor/patchunicode/1015/)|Jscriptマクロ高速化|||open||2015/12/6|2018/3/25|
 |[1014](https://sourceforge.net/p/sakura-editor/patchunicode/1014/)|文字間隔に 1以上の値を設定すると改行がうまく扱えなくなる|||open||2015/12/5|2017/9/4|
 |[1011](https://sourceforge.net/p/sakura-editor/patchunicode/1011/)|ルールファイル拡張3(IgnoreCase/​SkipChars/​SkipRegex)|||open||2015/11/13|2016/4/27|
-|[1009](https://sourceforge.net/p/sakura-editor/patchunicode/1009/)|タブ切り替え時のAeroSnap対応|||open||2015/11/3|2016/4/2|
+|[1009](https://sourceforge.net/p/sakura-editor/patchunicode/1009/)|タブ切り替え時のAeroSnap対応|[#45](https://github.com/sakura-editor/sakura/issues/47)||open||2015/11/3|2016/4/2|
 |[1006](https://sourceforge.net/p/sakura-editor/patchunicode/1006/)|改行文字部分とそれより後ろのキャレット移動に関して|||open||2015/10/16|2015/10/24|
 |[989](https://sourceforge.net/p/sakura-editor/patchunicode/989/)|セッション保存復元|||open||2015/3/6|2015/3/6|
 |[986](https://sourceforge.net/p/sakura-editor/patchunicode/986/)|Grep(置換)でファイル部分もファイル選択ダイアログから設定できるように|||open||2015/3/3|2015/3/3|
