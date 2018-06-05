@@ -1,3 +1,5 @@
+[SourceForgeに上がっているパッチ](https://sourceforge.net/p/sakura-editor/patchunicode/) を整理したもの。ひとつひとつ精査して必要なものは GitHub 側にも取り込んでいく予定。
+
 |URL|Summary|Status|Owner|Created|Updated|Ticket No.|Pull Request No.|
 | :--- |  :--- |  :--- |  :--- |  :--- |  :--- |  :--- |  :--- | 
 |[1117](https://sourceforge.net/p/sakura-editor/patchunicode/1117/)|CShareData::InitShareData を整理して次の変更にそなえます。|open||2018/4/24|2018/4/24|||
