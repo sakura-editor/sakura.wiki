@@ -1,4 +1,5 @@
-[SourceForgeに上がっているパッチ](https://sourceforge.net/p/sakura-editor/patchunicode/) を整理したもの。ひとつひとつ精査して必要なものは GitHub 側にも取り込んでいく予定。
+[SourceForgeに上がっているパッチ(PatchUnicode)](https://sourceforge.net/p/sakura-editor/patchunicode/) を整理したもの。  
+ひとつひとつ精査して必要なものは GitHub 側にも取り込んでいく予定。
 
 |URL|Summary|Status|Owner|Created|Updated|Ticket No.|Pull Request No.|
 | :--- |  :--- |  :--- |  :--- |  :--- |  :--- |  :--- |  :--- | 
