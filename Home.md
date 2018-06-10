@@ -7,6 +7,11 @@
 - 開発の話については OSDN と GitHub で行ったり来たりするの良くないので、開発の話は主に GitHub Issues でやっていきましょう。
 - リアルタイムにチャット議論したいときは Slack うまく使っていきましょう（運用ポリシーは定めていません）。
 
+## 現在運用中のブランチ
+- master … 本家最新版
+- x64 … 64bit 対応の分担作業のため一時的に分岐させたブランチ。対応が完了したら master にマージする。
+  - [x64 のビルドに対応する #40](https://github.com/sakura-editor/sakura/issues/40)
+
 ## 提案・要望等
 [GitHub Issues](https://github.com/sakura-editor/sakura/issues) に提案等書いてもらえると開発者が反応して議論が始まります。
 
