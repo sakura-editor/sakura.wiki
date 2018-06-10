@@ -13,3 +13,13 @@
 4. 以下のようなリンクがクリップボードにコピーされます。これは GitHash を含むのでソースが変更されても影響を受けません。
 
 `https://github.com/sakura-editor/sakura/blob/1633967231258415934b7705e8ca66d24807fdec/sakura/sakura.vcxproj#L95`
+
+5. 95 をクリックした後、Shift を押しながら 100 をクリックすると 95 行目 ～ 100行目が選択されます。
+
+![github-link-source-multiline](https://user-images.githubusercontent.com/5567450/41206834-a7f42416-6d45-11e8-930f-2c4cb0c439f3.png)
+
+6. 同様に、… をクリックして、Copy Permalink をクリックすると以下のようなリンクがクリップボードにコピーされます。
+
+`https://github.com/sakura-editor/sakura/blob/1633967231258415934b7705e8ca66d24807fdec/sakura/sakura.vcxproj#L95-L100`
+
+
