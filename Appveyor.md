@@ -3,8 +3,9 @@
 ## Appveyor に関する質問
 
 以下で質問できます。
+
 https://github.com/appveyor/ci/issues
 
 ## 利用可能なソフト
 
-https://www.appveyor.com/docs/build-environment/#tools
+https://www.appveyor.com/docs/build-environment/#pre-installed-software
