@@ -1,11 +1,11 @@
 ## Discussion
 - [OSDN Forum](https://osdn.net/projects/sakura-editor/forums/) … 主に一般話題。
 - [GitHub Issues](https://github.com/sakura-editor/sakura/issues) … 主に開発話題。
-- [Slack](https://sakura-editor-slack.herokuapp.com/) … 話題混在。
+- [Discord](https://discord.gg/MTWB4ut) … チャットルーム。話題混在。
 
 ### 使い分け
 - 開発の話については OSDN と GitHub で行ったり来たりするの良くないので、開発の話は主に GitHub Issues でやっていきましょう。
-- リアルタイムにチャット議論したいときは Slack うまく使っていきましょう（運用ポリシーは定めていません）。
+- リアルタイムにチャット議論したいときは [Discord](https://discord.gg/MTWB4ut) もうまく使っていきましょう（運用ポリシーは定めていません）。
 
 ## 現在運用中のブランチ
 - master … 本家最新版
