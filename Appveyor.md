@@ -9,3 +9,7 @@ https://github.com/appveyor/ci/issues
 ## 利用可能なソフト
 
 https://www.appveyor.com/docs/build-environment/#pre-installed-software
+
+## 利用可能な環境変数
+
+https://www.appveyor.com/docs/environment-variables/
