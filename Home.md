@@ -33,3 +33,10 @@ master への直 push はしません。できないような設定にしてあ�
 ソースコード変更内容についてのコメントであったり、動作確認結果であったり、何かしら指摘がわかるようにコメントいただけると助かります。  
 
 全体的に Pull request 内容に問題がない（マージ可能だと思う）ときには approve 操作を行ってください。「LGTM (Look good to me)」とか「+1」とか「:+1:」とか「良いと思います！」とかそんな感じのコメントでも良いです。よしなに運用しましょう。
+
+
+## カスタムフィルタ条件
+
+### マージ済みの PR で milestone が割り当てられていないもの
+
+https://github.com/sakura-editor/sakura/pulls?q=is%3Apr+no%3Amilestone+is%3Aclosed+review%3Aapproved
