@@ -1,5 +1,3 @@
-# GitHub Tips: Markdown に対して目次を作る方法
-
 Visual Studio Code の [Markdown TOC](https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc) 
 プラグインを使うと簡単に目次を作成、更新できる。
 
