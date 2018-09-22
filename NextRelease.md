@@ -12,6 +12,19 @@ http://sakura.qp.land.to/?cmd=read&page=History%2F2.3.2.0
 ## リリースノート草稿
 あとでまとめる
 
+## Release時疎通確認
+- bregonig.dll
+    - grep実行
+- ctags.exe
+    - タグファイル作成
+- sakura.exe
+    - 起動、ファイル編集、保存
+- sakura_lang_en_US.dll
+    - 英語モード切替
+- インストーラー
+    - インストール、アンインストール
+
+
 ## git log
 git log --reverse --pretty="%h %ad %an %s"
 
@@ -98,3 +111,5 @@ d578c28c 2018-06-06 08:57:55 +0900 kobake Add 'help/sakura/' from commit 'be0103
 3d3f547f 2018-06-06 09:03:57 +0900 kobake help/plugin/help のファイルを help/plugin 直下に移動
 ef37d020 2018-06-06 22:37:17 +0900 kobake Merge pull request #63 from sakura-editor/import-helps
 ```
+
+
