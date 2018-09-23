@@ -1,6 +1,7 @@
 1. [Home](https://github.com/sakura-editor/sakura/wiki)
     1. [Members](https://github.com/sakura-editor/sakura/wiki/05.Members)
     1. [DevelopmentPolicy](https://github.com/sakura-editor/sakura/wiki/10.DevelopmentPolicy)
+    1. [Pull request Guide line](https://github.com/sakura-editor/sakura/wiki/11.SakuraEditor_PRGuide)
     1. [License](https://github.com/sakura-editor/sakura/wiki/License)
     1. Operations
         1. [NextRelease](https://github.com/sakura-editor/sakura/wiki/NextRelease)
