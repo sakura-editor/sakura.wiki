@@ -13,6 +13,10 @@ https://github.com/orgs/sakura-editor/projects
 * Done
 
 の３つを主に作成(Project作成時に、Template"Basic kanban"を選ぶと上記３つが入ってます)
+Linked repositoriesは必要に応じて追加ですが、リリース時に関連する以下の３は入れるようにしましょう。
+* sakura
+* sakura-editor.github.io
+* management-forum
 
 ### カンバンにタスク追加するしないのザックリ判断基準
 - 「これは絶対に必要」なタスクだけ追加する感じでお願いします。
