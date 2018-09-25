@@ -12,6 +12,11 @@
 
 少し踏み込んだ話をすると、議論するまでもなく採用されそうな実装については Issues 飛ばしていきなり [Pull requests](https://github.com/sakura-editor/sakura/pulls) 出してもらっても良いです（というかそのほうがトピックが分散しなくてありがたいです）。
 
+## Pull request を送る際の文字コードに関して
+
+**Pull Request を送る場合は、cpp/h ファイルを UTF-8 BOM 付きで保存してください。**
+もし UTF-8 BOM 付きで保存していない場合、#478 (#479) の対応により、appveyor ビルドが失敗します。
+
 ## レビュー・マージ方針
 ### master への直接 push はしない
 master への直 push はしません。できないような設定にしてあります。  
