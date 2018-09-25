@@ -15,7 +15,7 @@
 ## Pull request を送る際の文字コードに関して
 
 **Pull Request を送る場合は、cpp/h ファイルを UTF-8 BOM 付きで保存してください。**
-もし UTF-8 BOM 付きで保存していない場合、#478 (#479) の対応により、appveyor ビルドが失敗します。
+もし UTF-8 BOM 付きで保存していない場合、 [#478](https://github.com/sakura-editor/sakura/pull/478), [#479](https://github.com/sakura-editor/sakura/pull/479) の対応により、appveyor ビルドが失敗します。
 
 ## レビュー・マージ方針
 ### master への直接 push はしない
