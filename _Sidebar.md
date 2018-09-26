@@ -6,6 +6,7 @@
     1. Operations
         1. [NextRelease](https://github.com/sakura-editor/sakura/wiki/NextRelease)
         1. [kanban](https://github.com/sakura-editor/sakura/wiki/ProjectOperation)
+        1. [Troubleshooting](https://github.com/sakura-editor/sakura/wiki/Troubleshooting)
 1. Document
     1. [PackageStructure](https://github.com/sakura-editor/sakura/wiki/PackageStructure)
     1. [SourceForgePatches](https://github.com/sakura-editor/sakura/wiki/SourceForgePatches)
