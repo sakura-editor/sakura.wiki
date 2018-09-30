@@ -8,6 +8,7 @@
         1. [kanban](https://github.com/sakura-editor/sakura/wiki/ProjectOperation)
         1. [Troubleshooting](https://github.com/sakura-editor/sakura/wiki/Troubleshooting)
 1. Document
+    1. [Naming Rule](https://github.com/sakura-editor/sakura/wiki/NamingRule)
     1. [PackageStructure](https://github.com/sakura-editor/sakura/wiki/PackageStructure)
     1. [SourceForgePatches](https://github.com/sakura-editor/sakura/wiki/SourceForgePatches)
     1. [Unicode Literal](https://github.com/sakura-editor/sakura/wiki/UnicodeLiteral)
