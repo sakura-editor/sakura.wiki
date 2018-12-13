@@ -1,4 +1,46 @@
 正式リリースの際に sakura-editor/sakura/CHANGELOG.md を更新します。
 
-https://github.com/sakura-editor/changelog-sakura で自動生成される [CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) を元に作成予定です。
+[changelog-sakura](https://github.com/sakura-editor/changelog-sakura) で自動生成される [CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) を元に作成予定です。
 
+# 自動生成とラベル付けについて
+
+[changelog-sakura](https://github.com/sakura-editor/changelog-sakura) は主に下記のルールで CHANGELOG.md を作ってくれます。
+
+- [sakura-editor/sakura](https://github.com/sakura-editor/sakura) リポジトリの PR と Issue から作ってくれます。
+- CI,management,refactoring,duplicate などのラベルが付いていると抽出されません。
+  - 具体的には [makeChangeLog.batのEXCLUDELABELS](https://github.com/sakura-editor/changelog-sakura/blob/master/makeChangeLog.bat#L10) 記述のラベルが除外されます。
+- enhancement と bug ラベルは自動分類されます。
+  - どちらにも分類されなかったものは Closed issues と Merged pull requests になります。
+
+```
+ 【sakura-editor/sakura リポジトリ】                                                  
+    [PR と Issue]                                                                       
+        ↓                                                                              
+        ↓                 【sakura-editor/changelog-sakura リポジトリ】
+     ラベル除外、自動分類    [AppVeyor + github-changelog-generator]
+        ↓                                                                              
+    [CHANGELOG.md]                                                                      
+        ↓
+        ↓ リリース時に手動で整形してコミットする
+        ↓
+ 【sakura-editor/sakura リポジトリ】                                                  
+    [CHANGELOG.md]
+```
+
+# リリース時にやること
+
+- 自動生成された CHANGELOG.md をコミットします。基本コピペです。
+- Issue は不要なのでコピペしません。
+- 「新機能(enhancement)」と「バグ(bug)」は自動分類されますが「仕様変更(specification change)」は自動分類されないので分類したほうがいいかも。
+
+
+# 関連情報
+
+- https://github.com/sakura-editor/management-forum/issues/53
+- https://github.com/sakura-editor/changelog-sakura/issues/3
+- https://github.com/sakura-editor/changelog-sakura/pull/1
+
+
+# CHANGELOG.md スナップショット
+
+[CHANGELOG.mdスナップショット](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
