@@ -36,7 +36,7 @@
 
 # CHANGELOG.md スナップショット
 
-[CHANGELOG.mdスナップショット](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+[CHANGELOG.mdスナップショット](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%82%B9%E3%83%8A%E3%83%83%E3%83%97%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88)
 
 
 # 関連情報
