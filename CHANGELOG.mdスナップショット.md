@@ -1,4 +1,4 @@
-以下、自動生成された [CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) のコピペです。
+以下、[自動生成された CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) のコピペです。
 
 ----
 
