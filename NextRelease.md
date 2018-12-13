@@ -10,7 +10,8 @@
 http://sakura.qp.land.to/?cmd=read&page=History%2F2.3.2.0
 
 ## リリースノート草稿
-あとでまとめる
+
+[CHANGELOG.mdについて](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) 参照。
 
 ## Release時疎通確認方法
 - bregonig.dll
