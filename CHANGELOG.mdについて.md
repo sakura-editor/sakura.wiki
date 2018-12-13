@@ -8,7 +8,7 @@
 
 - [sakura-editor/sakura](https://github.com/sakura-editor/sakura) リポジトリの PR と Issue から作ってくれます。
 - CI,management,refactoring,duplicate などのラベルが付いていると抽出されません。
-  - 具体的には [makeChangeLog.batのEXCLUDELABELS](https://github.com/sakura-editor/changelog-sakura/blob/master/makeChangeLog.bat#L10) 記述のラベルが除外されます。
+  - 具体的には [makeChangeLog.batのEXCLUDELABELS](https://github.com/sakura-editor/changelog-sakura/blob/d92280ec4759af4b8bed4e2707c31db7f1ddd602/makeChangeLog.bat#L10) 記述のラベルが除外されます。
 - enhancement と bug ラベルは自動分類されます。
   - どちらにも分類されなかったものは Closed issues と Merged pull requests になります。
 
