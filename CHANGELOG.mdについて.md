@@ -27,11 +27,16 @@
     [CHANGELOG.md]
 ```
 
-# リリース時にやること
+# リリース時にやること(案)
 
 - 自動生成された CHANGELOG.md をコミットします。基本コピペです。
 - Issue は不要なのでコピペしません。
 - 「新機能(enhancement)」と「バグ(bug)」は自動分類されますが「仕様変更(specification change)」は自動分類されないので分類したほうがいいかも。
+
+
+# CHANGELOG.md スナップショット
+
+[CHANGELOG.mdスナップショット](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 
 # 関連情報
@@ -39,8 +44,3 @@
 - https://github.com/sakura-editor/management-forum/issues/53
 - https://github.com/sakura-editor/changelog-sakura/issues/3
 - https://github.com/sakura-editor/changelog-sakura/pull/1
-
-
-# CHANGELOG.md スナップショット
-
-[CHANGELOG.mdスナップショット](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
