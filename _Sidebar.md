@@ -5,6 +5,7 @@
     1. [License](https://github.com/sakura-editor/sakura/wiki/License)
     1. Operations
         1. [NextRelease](https://github.com/sakura-editor/sakura/wiki/NextRelease)
+        1. [CHANGELOG.mdについて](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
         1. [kanban](https://github.com/sakura-editor/sakura/wiki/ProjectOperation)
         1. [Troubleshooting](https://github.com/sakura-editor/sakura/wiki/Troubleshooting)
 1. Document
