@@ -48,6 +48,7 @@
 
 # 関連情報
 
+- https://github.com/sakura-editor/changelog-sakura/pull/13
 - https://github.com/sakura-editor/management-forum/issues/53
 - https://github.com/sakura-editor/changelog-sakura/issues/3
 - https://github.com/sakura-editor/changelog-sakura/pull/1
