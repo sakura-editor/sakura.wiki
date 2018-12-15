@@ -10,8 +10,15 @@
 - CI,management,refactoring,duplicate などのラベルが付いていると抽出されません。
   - 各ラベルの説明に【ChangeLog除外】と書いています。
   - 具体的には [makeChangeLog.batのEXCLUDELABELS](https://github.com/sakura-editor/changelog-sakura/blob/d92280ec4759af4b8bed4e2707c31db7f1ddd602/makeChangeLog.bat#L10) 記述のラベルが除外されます。
-- enhancement と bug ラベルは自動分類されます。
-  - どちらにも分類されなかったものは Closed issues と Merged pull requests になります。
+- 下記のルールで分類されます。
+
+| PRやIssueのラベル | 分類 |
+| --- | --- |
+| `enhancement`          | 機能追加 |
+| `bug`                  | バグ修正 |
+| `specification change` | 仕様変更 |
+| 上記以外のPR            | その他変更 |
+| 上記以外のIssue         | Closed issues |
 
 ```
  【sakura-editor/sakura リポジトリ】                                                  
@@ -32,7 +39,6 @@
 
 - 自動生成された CHANGELOG.md をコミットします。基本コピペです。
 - Issue は不要なのでコピペしません。
-- 「新機能(enhancement)」と「バグ(bug)」は自動分類されますが「仕様変更(specification change)」は自動分類されないので分類したほうがいいかも。
 
 
 # CHANGELOG.md スナップショット
