@@ -8,7 +8,18 @@
 
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.3.2.0...HEAD)
 
-**Implemented enhancements:**
+### 仕様変更       
+
+- \[仕様変更提案\] ファイルの排他制御モードのデフォルトを 「排他制御しない」に変えませんか? [\#260](https://github.com/sakura-editor/sakura/issues/260)
+- \[仕様変更提案\] テキストの折り返し方法のデフォルトを 「折り返さない」に変更しませんか? [\#258](https://github.com/sakura-editor/sakura/issues/258)
+- 仕様変更要望：「常駐しない」をデフォルトにしたい。 [\#29](https://github.com/sakura-editor/sakura/issues/29)
+- アウトライン解析の更新アイコンを変更する [\#558](https://github.com/sakura-editor/sakura/pull/558) ([berryzplus](https://github.com/berryzplus))
+- Universal ctags \(2018-09-16 の daily build\) を組み込む [\#454](https://github.com/sakura-editor/sakura/pull/454) ([m-tmatma](https://github.com/m-tmatma))
+- バージョンダイアログの "Share Ver" 表記を削除する [\#449](https://github.com/sakura-editor/sakura/pull/449) ([m-tmatma](https://github.com/m-tmatma))
+- テキストの折り返し方法のデフォルトを 「折り返さない」に変更 [\#267](https://github.com/sakura-editor/sakura/pull/267) ([m-tmatma](https://github.com/m-tmatma))
+- 「ファイルの排他制御モード」のデフォルトを 「排他制御しない」に変更する [\#263](https://github.com/sakura-editor/sakura/pull/263) ([m-tmatma](https://github.com/m-tmatma))
+
+### 機能追加 
 
 - ファイルの場所を管理者としてコマンドプロンプトを開く、に対応する [\#608](https://github.com/sakura-editor/sakura/issues/608)
 - 「エクスプローラーで開く」、「コマンドプロンプトを開く」等のコマンドのアイコンを対応する [\#607](https://github.com/sakura-editor/sakura/issues/607)
@@ -41,7 +52,7 @@
 - エディタ設定：インデント設定と行末スペース削り [\#245](https://github.com/sakura-editor/sakura/pull/245) ([kobake](https://github.com/kobake))
 - \[x64対応\] バージョン情報にPlatform情報を埋め込み \(32bit/64bit\) [\#179](https://github.com/sakura-editor/sakura/pull/179) ([kobake](https://github.com/kobake))
 
-**Fixed bugs:**
+### バグ修正                
 
 - Alt+F1 \(ヘルプ\) するとサクラエディタが落ちる [\#643](https://github.com/sakura-editor/sakura/issues/643)
 - 通常のソリューションのコンパイル前に tests\build-and-test.bat でビルドするとコンパイルエラーになる [\#561](https://github.com/sakura-editor/sakura/issues/561)
@@ -101,8 +112,6 @@
 - バッチファイルのコピーで /Y と /B をつける [\#338](https://github.com/sakura-editor/sakura/issues/338)
 - Markdown の整理 [\#334](https://github.com/sakura-editor/sakura/issues/334)
 - sakura-editor/sakura/installer/readme.txt を修正したいと思い立ったが・・・ [\#328](https://github.com/sakura-editor/sakura/issues/328)
-- \[仕様変更提案\] ファイルの排他制御モードのデフォルトを 「排他制御しない」に変えませんか? [\#260](https://github.com/sakura-editor/sakura/issues/260)
-- \[仕様変更提案\] テキストの折り返し方法のデフォルトを 「折り返さない」に変更しませんか? [\#258](https://github.com/sakura-editor/sakura/issues/258)
 - Markdown で目次を作る [\#253](https://github.com/sakura-editor/sakura/issues/253)
 - appveyor でのビルドの構成に関してドキュメントを書く [\#244](https://github.com/sakura-editor/sakura/issues/244)
 - 英語表示したときの著作権表示について考える [\#233](https://github.com/sakura-editor/sakura/issues/233)
@@ -124,7 +133,6 @@
 - ライセンスの話 [\#41](https://github.com/sakura-editor/sakura/issues/41)
 - MakefileMake  を \#18 の変更に対応させる [\#39](https://github.com/sakura-editor/sakura/issues/39)
 - Appveyor で強制リビルドする方法 [\#37](https://github.com/sakura-editor/sakura/issues/37)
-- 仕様変更要望：「常駐しない」をデフォルトにしたい。 [\#29](https://github.com/sakura-editor/sakura/issues/29)
 - pre-build, post-build の Power Shell 対応 [\#28](https://github.com/sakura-editor/sakura/issues/28)
 - 旧 web site へのリンクを新 Web site に切り替える [\#26](https://github.com/sakura-editor/sakura/issues/26)
 - ヘッダメイク。メイクファイルメイクのプロジェクトファイルの位置について [\#24](https://github.com/sakura-editor/sakura/issues/24)
@@ -132,8 +140,9 @@
 - Funccode\_define.h および Funccode\_enum.h の生成処理が動作していない [\#21](https://github.com/sakura-editor/sakura/issues/21)
 - Appveyor で sakura editor の organization 用のアカウントを作成してほしい [\#15](https://github.com/sakura-editor/sakura/issues/15)
 
-**Merged pull requests:**
+### その他変更                   
 
+- `README.md` で `タスクトレイのメニュー項目をデバッグする方法` に変更 [\#700](https://github.com/sakura-editor/sakura/pull/700) ([m-tmatma](https://github.com/m-tmatma))
 - \#include \<locale.h\> 追加 [\#694](https://github.com/sakura-editor/sakura/pull/694) ([beru](https://github.com/beru))
 - CodeFactor の badge を追加 [\#693](https://github.com/sakura-editor/sakura/pull/693) ([m-tmatma](https://github.com/m-tmatma))
 - 8bit256色ツールアイコンを取り込む [\#690](https://github.com/sakura-editor/sakura/pull/690) ([berryzplus](https://github.com/berryzplus))
@@ -158,7 +167,6 @@
 - テストコードで\_swprintf\_pの利用をやめる [\#593](https://github.com/sakura-editor/sakura/pull/593) ([berryzplus](https://github.com/berryzplus))
 - Build and run tests on MinGW environment. [\#591](https://github.com/sakura-editor/sakura/pull/591) ([ds14050](https://github.com/ds14050))
 - URLリンクの改善 [\#566](https://github.com/sakura-editor/sakura/pull/566) ([berryzplus](https://github.com/berryzplus))
-- アウトライン解析の更新アイコンを変更する [\#558](https://github.com/sakura-editor/sakura/pull/558) ([berryzplus](https://github.com/berryzplus))
 - Fix \#509 「Ctrl+左ボタンダウンからの左ボタンドラッグによる単語選択がちょっとおかしい」 [\#552](https://github.com/sakura-editor/sakura/pull/552) ([ds14050](https://github.com/ds14050))
 - ドロップダウンメニューに履歴の管理を追加 [\#551](https://github.com/sakura-editor/sakura/pull/551) ([berryzplus](https://github.com/berryzplus))
 - doxygen コメントの @file をつける [\#535](https://github.com/sakura-editor/sakura/pull/535) ([m-tmatma](https://github.com/m-tmatma))
@@ -180,10 +188,8 @@
 - IME編集エリアの位置変更を行う ImmSetCompositionWindow の呼び出しは IMEが開いている時だけに限定 [\#460](https://github.com/sakura-editor/sakura/pull/460) ([beru](https://github.com/beru))
 - ツールバーの状態更新を必要な場合にのみ行うように変更 [\#456](https://github.com/sakura-editor/sakura/pull/456) ([beru](https://github.com/beru))
 - bregonig のライセンスファイルをライセンス用のサブフォルダに配置する [\#455](https://github.com/sakura-editor/sakura/pull/455) ([m-tmatma](https://github.com/m-tmatma))
-- Universal ctags \(2018-09-16 の daily build\) を組み込む [\#454](https://github.com/sakura-editor/sakura/pull/454) ([m-tmatma](https://github.com/m-tmatma))
 - SetScrollInfo の呼び出しを抑制 [\#453](https://github.com/sakura-editor/sakura/pull/453) ([beru](https://github.com/beru))
 - ステータスバーのテキスト設定、既に同じ値が設定されている場合は再設定しないようにする [\#452](https://github.com/sakura-editor/sakura/pull/452) ([beru](https://github.com/beru))
-- バージョンダイアログの "Share Ver" 表記を削除する [\#449](https://github.com/sakura-editor/sakura/pull/449) ([m-tmatma](https://github.com/m-tmatma))
 - タイプ別設定のカラーで強調キーワードの共通設定を押すと表示されるダイアログの高さ調整、DPIスケーリング [\#443](https://github.com/sakura-editor/sakura/pull/443) ([beru](https://github.com/beru))
 - ctestを有効にする [\#441](https://github.com/sakura-editor/sakura/pull/441) ([berryzplus](https://github.com/berryzplus))
 - Pull Request を簡単にローカルに取得するためのバッチファイルを追加 \(take2\) [\#440](https://github.com/sakura-editor/sakura/pull/440) ([m-tmatma](https://github.com/m-tmatma))
@@ -229,8 +235,6 @@
 - rc ファイルも .editorconfig の対象にする [\#325](https://github.com/sakura-editor/sakura/pull/325) ([m-tmatma](https://github.com/m-tmatma))
 - 英語表示したときの著作権表示でプログラム本体とリソースを別に表示する [\#315](https://github.com/sakura-editor/sakura/pull/315) ([m-tmatma](https://github.com/m-tmatma))
 - 変換先バッファ確保の new で例外処理を行わないように std::nothrow 指定追加 [\#287](https://github.com/sakura-editor/sakura/pull/287) ([beru](https://github.com/beru))
-- テキストの折り返し方法のデフォルトを 「折り返さない」に変更 [\#267](https://github.com/sakura-editor/sakura/pull/267) ([m-tmatma](https://github.com/m-tmatma))
-- 「ファイルの排他制御モード」のデフォルトを 「排他制御しない」に変更する [\#263](https://github.com/sakura-editor/sakura/pull/263) ([m-tmatma](https://github.com/m-tmatma))
 - markdown に TOC を追加 [\#255](https://github.com/sakura-editor/sakura/pull/255) ([m-tmatma](https://github.com/m-tmatma))
 - copyright を 2018 に変更 [\#232](https://github.com/sakura-editor/sakura/pull/232) ([m-tmatma](https://github.com/m-tmatma))
 - grep実行中はテキスト置換処理の進捗ダイアログ表示を抑制 [\#211](https://github.com/sakura-editor/sakura/pull/211) ([beru](https://github.com/beru))
@@ -259,18 +263,25 @@
 - Create README.md [\#9](https://github.com/sakura-editor/sakura/pull/9) ([kobake](https://github.com/kobake))
 
 ## [v2.3.2.0](https://github.com/sakura-editor/sakura/tree/v2.3.2.0) (2017-05-02)
+
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.3.1.0...v2.3.2.0)
 
 ## [v2.3.1.0](https://github.com/sakura-editor/sakura/tree/v2.3.1.0) (2016-08-13)
+
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.3.0.0...v2.3.1.0)
 
 ## [v2.3.0.0](https://github.com/sakura-editor/sakura/tree/v2.3.0.0) (2015-10-12)
+
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.2.0.1...v2.3.0.0)
 
 ## [v2.2.0.1](https://github.com/sakura-editor/sakura/tree/v2.2.0.1) (2015-03-01)
+
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.2.0.0...v2.2.0.1)
 
 ## [v2.2.0.0](https://github.com/sakura-editor/sakura/tree/v2.2.0.0) (2015-02-22)
+
+[Full Changelog](https://github.com/sakura-editor/sakura/compare/c1357c0cf2b5dcee5458d2e48f2b0b3130643db9...v2.2.0.0)
+
 
 
 \* *This Change Log was automatically generated by [github_changelog_generator](https://github.com/skywinder/Github-Changelog-Generator)*
