@@ -8,7 +8,7 @@
 
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.3.2.0...HEAD)
 
-### 仕様変更       
+### 仕様変更
 
 - \[仕様変更提案\] ファイルの排他制御モードのデフォルトを 「排他制御しない」に変えませんか? [\#260](https://github.com/sakura-editor/sakura/issues/260)
 - \[仕様変更提案\] テキストの折り返し方法のデフォルトを 「折り返さない」に変更しませんか? [\#258](https://github.com/sakura-editor/sakura/issues/258)
@@ -18,9 +18,11 @@
 - バージョンダイアログの "Share Ver" 表記を削除する [\#449](https://github.com/sakura-editor/sakura/pull/449) ([m-tmatma](https://github.com/m-tmatma))
 - テキストの折り返し方法のデフォルトを 「折り返さない」に変更 [\#267](https://github.com/sakura-editor/sakura/pull/267) ([m-tmatma](https://github.com/m-tmatma))
 - 「ファイルの排他制御モード」のデフォルトを 「排他制御しない」に変更する [\#263](https://github.com/sakura-editor/sakura/pull/263) ([m-tmatma](https://github.com/m-tmatma))
+- 仕様変更要望：「常駐しない」をデフォルトにしたい。 \#29 [\#32](https://github.com/sakura-editor/sakura/pull/32) ([berryzplus](https://github.com/berryzplus))
 
-### 機能追加 
+### 機能追加
 
+- 背景画像に対して透過効果を出来るようにして欲しいです [\#665](https://github.com/sakura-editor/sakura/issues/665)
 - ファイルの場所を管理者としてコマンドプロンプトを開く、に対応する [\#608](https://github.com/sakura-editor/sakura/issues/608)
 - 「エクスプローラーで開く」、「コマンドプロンプトを開く」等のコマンドのアイコンを対応する [\#607](https://github.com/sakura-editor/sakura/issues/607)
 - `ファイルの場所をコマンドプロンプトで開く`、および、`ファイルの場所をPowerShellで開く` を検討する [\#556](https://github.com/sakura-editor/sakura/issues/556)
@@ -34,6 +36,7 @@
 - Python のアウトライン解析をデフォルトで使えるようにする [\#52](https://github.com/sakura-editor/sakura/issues/52)
 - sakura\_lang のプロジェクトを Visual Studio 2017 に更新する [\#20](https://github.com/sakura-editor/sakura/issues/20)
 - バージョン情報で git の commit hash を表示する [\#18](https://github.com/sakura-editor/sakura/issues/18)
+- \[拾い物です\] 背景画像表示の不透明度を設定出来るように変更 [\#704](https://github.com/sakura-editor/sakura/pull/704) ([ds14050](https://github.com/ds14050))
 - Windows Imaging Component を使って背景画像を読み込み、透過描画対応 [\#683](https://github.com/sakura-editor/sakura/pull/683) ([beru](https://github.com/beru))
 - コマンドアイコンの追加 [\#680](https://github.com/sakura-editor/sakura/pull/680) ([berryzplus](https://github.com/berryzplus))
 - 「ファイルのプロパティ」ダイアログのエディットコントロールにTabStopを付ける [\#670](https://github.com/sakura-editor/sakura/pull/670) ([beru](https://github.com/beru))
@@ -52,7 +55,7 @@
 - エディタ設定：インデント設定と行末スペース削り [\#245](https://github.com/sakura-editor/sakura/pull/245) ([kobake](https://github.com/kobake))
 - \[x64対応\] バージョン情報にPlatform情報を埋め込み \(32bit/64bit\) [\#179](https://github.com/sakura-editor/sakura/pull/179) ([kobake](https://github.com/kobake))
 
-### バグ修正                
+### バグ修正
 
 - Alt+F1 \(ヘルプ\) するとサクラエディタが落ちる [\#643](https://github.com/sakura-editor/sakura/issues/643)
 - 通常のソリューションのコンパイル前に tests\build-and-test.bat でビルドするとコンパイルエラーになる [\#561](https://github.com/sakura-editor/sakura/issues/561)
@@ -95,6 +98,7 @@
 - アウトライン解析の「更新」のアイコンが「Windows」マークなのは直感的じゃないので変えて欲しい [\#543](https://github.com/sakura-editor/sakura/issues/543)
 - appveyorビルドがpythonのエラーで失敗してしまう [\#541](https://github.com/sakura-editor/sakura/issues/541)
 - doxygen コメントの @file に関して [\#532](https://github.com/sakura-editor/sakura/issues/532)
+- GitHubのプロジェクト説明文について [\#500](https://github.com/sakura-editor/sakura/issues/500)
 - ヘルプの説明を exuberant ctags → Universal ctags に変更する [\#458](https://github.com/sakura-editor/sakura/issues/458)
 - exuberant ctags を Universal ctags  に差し替えるか検討する [\#450](https://github.com/sakura-editor/sakura/issues/450)
 - exuberant ctags をインストーラに同梱したい [\#448](https://github.com/sakura-editor/sakura/issues/448)
@@ -140,11 +144,14 @@
 - Funccode\_define.h および Funccode\_enum.h の生成処理が動作していない [\#21](https://github.com/sakura-editor/sakura/issues/21)
 - Appveyor で sakura editor の organization 用のアカウントを作成してほしい [\#15](https://github.com/sakura-editor/sakura/issues/15)
 
-### その他変更                   
+### その他変更
 
+- Grep に関するメニューにショートカットを指定する [\#705](https://github.com/sakura-editor/sakura/pull/705) ([m-tmatma](https://github.com/m-tmatma))
 - `README.md` で `タスクトレイのメニュー項目をデバッグする方法` に変更 [\#700](https://github.com/sakura-editor/sakura/pull/700) ([m-tmatma](https://github.com/m-tmatma))
+- CHANGELOG.md の生成方法や取得方法を簡単に参照できるように markdown に説明を追加する [\#696](https://github.com/sakura-editor/sakura/pull/696) ([m-tmatma](https://github.com/m-tmatma))
 - \#include \<locale.h\> 追加 [\#694](https://github.com/sakura-editor/sakura/pull/694) ([beru](https://github.com/beru))
 - CodeFactor の badge を追加 [\#693](https://github.com/sakura-editor/sakura/pull/693) ([m-tmatma](https://github.com/m-tmatma))
+- WinMainを整理したい [\#692](https://github.com/sakura-editor/sakura/pull/692) ([berryzplus](https://github.com/berryzplus))
 - 8bit256色ツールアイコンを取り込む [\#690](https://github.com/sakura-editor/sakura/pull/690) ([berryzplus](https://github.com/berryzplus))
 - マルチユーザ設定を有効にする [\#689](https://github.com/sakura-editor/sakura/pull/689) ([berryzplus](https://github.com/berryzplus))
 - ツール類のコンパイルオプションに/MPを付ける [\#688](https://github.com/sakura-editor/sakura/pull/688) ([berryzplus](https://github.com/berryzplus))
@@ -257,7 +264,6 @@
 - grep 処理速度改善 [\#77](https://github.com/sakura-editor/sakura/pull/77) ([beru](https://github.com/beru))
 - HeaderMake出力メッセージの英語化 [\#57](https://github.com/sakura-editor/sakura/pull/57) ([kobake](https://github.com/kobake))
 - MakefileMake 出力メッセージを英語に変更 [\#44](https://github.com/sakura-editor/sakura/pull/44) ([kobake](https://github.com/kobake))
-- 仕様変更要望：「常駐しない」をデフォルトにしたい。 \#29 [\#32](https://github.com/sakura-editor/sakura/pull/32) ([berryzplus](https://github.com/berryzplus))
 - \#26: web site のリンクを変更 [\#27](https://github.com/sakura-editor/sakura/pull/27) ([m-tmatma](https://github.com/m-tmatma))
 - バージョン情報で git の commit hash を表示する [\#19](https://github.com/sakura-editor/sakura/pull/19) ([m-tmatma](https://github.com/m-tmatma))
 - Create README.md [\#9](https://github.com/sakura-editor/sakura/pull/9) ([kobake](https://github.com/kobake))
