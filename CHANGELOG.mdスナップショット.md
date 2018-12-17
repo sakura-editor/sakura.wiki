@@ -10,9 +10,11 @@
 
 ### 仕様変更
 
+- 「名前を付けて保存」のデフォルトの文字コードセットをUTF-8にするのはいかがでしょうか？ [\#600](https://github.com/sakura-editor/sakura/issues/600)
 - \[仕様変更提案\] ファイルの排他制御モードのデフォルトを 「排他制御しない」に変えませんか? [\#260](https://github.com/sakura-editor/sakura/issues/260)
 - \[仕様変更提案\] テキストの折り返し方法のデフォルトを 「折り返さない」に変更しませんか? [\#258](https://github.com/sakura-editor/sakura/issues/258)
 - 仕様変更要望：「常駐しない」をデフォルトにしたい。 [\#29](https://github.com/sakura-editor/sakura/issues/29)
+- UTF8 BOMなし を文字コードのデフォルトにする [\#604](https://github.com/sakura-editor/sakura/pull/604) ([m-tmatma](https://github.com/m-tmatma))
 - アウトライン解析の更新アイコンを変更する [\#558](https://github.com/sakura-editor/sakura/pull/558) ([berryzplus](https://github.com/berryzplus))
 - Universal ctags \(2018-09-16 の daily build\) を組み込む [\#454](https://github.com/sakura-editor/sakura/pull/454) ([m-tmatma](https://github.com/m-tmatma))
 - バージョンダイアログの "Share Ver" 表記を削除する [\#449](https://github.com/sakura-editor/sakura/pull/449) ([m-tmatma](https://github.com/m-tmatma))
@@ -86,6 +88,7 @@
 
 **Closed issues:**
 
+- インストーラで「SAKURA EditorでGrep」メニューの追加 にショートカットがない [\#703](https://github.com/sakura-editor/sakura/issues/703)
 - 「簡易リビルド」機能が非推奨になったことへの対応 [\#676](https://github.com/sakura-editor/sakura/issues/676)
 - 「ファイルのプロパティ」ダイアログのエディットコントロールにTabStopを付ける [\#667](https://github.com/sakura-editor/sakura/issues/667)
 - キーワードヘルプのフォントが Yu Gothic UI 72pt の時にポップアップ表示の文字が欠けて表示される [\#639](https://github.com/sakura-editor/sakura/issues/639)
@@ -149,6 +152,7 @@
 - Grep に関するメニューにショートカットを指定する [\#705](https://github.com/sakura-editor/sakura/pull/705) ([m-tmatma](https://github.com/m-tmatma))
 - `README.md` で `タスクトレイのメニュー項目をデバッグする方法` に変更 [\#700](https://github.com/sakura-editor/sakura/pull/700) ([m-tmatma](https://github.com/m-tmatma))
 - CHANGELOG.md の生成方法や取得方法を簡単に参照できるように markdown に説明を追加する [\#696](https://github.com/sakura-editor/sakura/pull/696) ([m-tmatma](https://github.com/m-tmatma))
+- サイズボックスウィンドウをその都度作り直すのではなく表示・非表示を切り替えて使いまわす [\#695](https://github.com/sakura-editor/sakura/pull/695) ([beru](https://github.com/beru))
 - \#include \<locale.h\> 追加 [\#694](https://github.com/sakura-editor/sakura/pull/694) ([beru](https://github.com/beru))
 - CodeFactor の badge を追加 [\#693](https://github.com/sakura-editor/sakura/pull/693) ([m-tmatma](https://github.com/m-tmatma))
 - WinMainを整理したい [\#692](https://github.com/sakura-editor/sakura/pull/692) ([berryzplus](https://github.com/berryzplus))
