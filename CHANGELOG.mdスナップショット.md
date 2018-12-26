@@ -51,6 +51,7 @@
 - ツールバーを非表示から表示に切り替える際にアイコンの状態を設定する処理を呼び出し [\#464](https://github.com/sakura-editor/sakura/pull/464) ([beru](https://github.com/beru))
 - メールアドレスの色替え判定を高速化すると同時にRFCに準拠させる [\#421](https://github.com/sakura-editor/sakura/pull/421) ([berryzplus](https://github.com/berryzplus))
 - 『SAKURAで Grep』をエクスプローラに追加する [\#411](https://github.com/sakura-editor/sakura/pull/411) ([m-tmatma](https://github.com/m-tmatma))
+- grep/grep 置換で除外ファイル、除外フォルダを指定できるようにする [\#403](https://github.com/sakura-editor/sakura/pull/403) ([m-tmatma](https://github.com/m-tmatma))
 - 環境変数 SKIP\_CREATE\_GITHASH が 1 にセットしている場合、githash.h の生成をスキップする [\#319](https://github.com/sakura-editor/sakura/pull/319) ([m-tmatma](https://github.com/m-tmatma))
 - res ファイルのハッシュを計算するスクリプト [\#317](https://github.com/sakura-editor/sakura/pull/317) ([m-tmatma](https://github.com/m-tmatma))
 - python のアウトライン解析を実装 [\#314](https://github.com/sakura-editor/sakura/pull/314) ([m-tmatma](https://github.com/m-tmatma))
@@ -88,6 +89,7 @@
 
 **Closed issues:**
 
+- Chocolatey doxygen package is broken [\#707](https://github.com/sakura-editor/sakura/issues/707)
 - インストーラで「SAKURA EditorでGrep」メニューの追加 にショートカットがない [\#703](https://github.com/sakura-editor/sakura/issues/703)
 - 「簡易リビルド」機能が非推奨になったことへの対応 [\#676](https://github.com/sakura-editor/sakura/issues/676)
 - 「ファイルのプロパティ」ダイアログのエディットコントロールにTabStopを付ける [\#667](https://github.com/sakura-editor/sakura/issues/667)
@@ -149,6 +151,8 @@
 
 ### その他変更
 
+- HTML Help のプロジェクトで alias の指定間違いを修正 [\#717](https://github.com/sakura-editor/sakura/pull/717) ([m-tmatma](https://github.com/m-tmatma))
+- ダイアログのコントロールの見出し文字の見切れを修正 [\#711](https://github.com/sakura-editor/sakura/pull/711) ([beru](https://github.com/beru))
 - Grep に関するメニューにショートカットを指定する [\#705](https://github.com/sakura-editor/sakura/pull/705) ([m-tmatma](https://github.com/m-tmatma))
 - `README.md` で `タスクトレイのメニュー項目をデバッグする方法` に変更 [\#700](https://github.com/sakura-editor/sakura/pull/700) ([m-tmatma](https://github.com/m-tmatma))
 - CHANGELOG.md の生成方法や取得方法を簡単に参照できるように markdown に説明を追加する [\#696](https://github.com/sakura-editor/sakura/pull/696) ([m-tmatma](https://github.com/m-tmatma))
