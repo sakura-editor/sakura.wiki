@@ -20,13 +20,12 @@
 - バージョンダイアログの "Share Ver" 表記を削除する [\#449](https://github.com/sakura-editor/sakura/pull/449) ([m-tmatma](https://github.com/m-tmatma))
 - テキストの折り返し方法のデフォルトを 「折り返さない」に変更 [\#267](https://github.com/sakura-editor/sakura/pull/267) ([m-tmatma](https://github.com/m-tmatma))
 - 「ファイルの排他制御モード」のデフォルトを 「排他制御しない」に変更する [\#263](https://github.com/sakura-editor/sakura/pull/263) ([m-tmatma](https://github.com/m-tmatma))
-- 仕様変更要望：「常駐しない」をデフォルトにしたい。 \#29 [\#32](https://github.com/sakura-editor/sakura/pull/32) ([berryzplus](https://github.com/berryzplus))
+- 「常駐しない」をデフォルトに変更 [\#32](https://github.com/sakura-editor/sakura/pull/32) ([berryzplus](https://github.com/berryzplus))
 
 ### 機能追加
 
 - 背景画像に対して透過効果を出来るようにして欲しいです [\#665](https://github.com/sakura-editor/sakura/issues/665)
 - ファイルの場所を管理者としてコマンドプロンプトを開く、に対応する [\#608](https://github.com/sakura-editor/sakura/issues/608)
-- 「エクスプローラーで開く」、「コマンドプロンプトを開く」等のコマンドのアイコンを対応する [\#607](https://github.com/sakura-editor/sakura/issues/607)
 - `ファイルの場所をコマンドプロンプトで開く`、および、`ファイルの場所をPowerShellで開く` を検討する [\#556](https://github.com/sakura-editor/sakura/issues/556)
 - エディタの各ドキュメントのタブ部分の右クリックメニューでエクスプローラを開く機能を検討する [\#420](https://github.com/sakura-editor/sakura/issues/420)
 - エクスプローラの右クリックメニューに、『SAKURAでGrep』を追加する [\#410](https://github.com/sakura-editor/sakura/issues/410)
@@ -38,6 +37,7 @@
 - Python のアウトライン解析をデフォルトで使えるようにする [\#52](https://github.com/sakura-editor/sakura/issues/52)
 - sakura\_lang のプロジェクトを Visual Studio 2017 に更新する [\#20](https://github.com/sakura-editor/sakura/issues/20)
 - バージョン情報で git の commit hash を表示する [\#18](https://github.com/sakura-editor/sakura/issues/18)
+- 開いているファイルのフォルダのパスをクリップボードにコピーできるようにする [\#718](https://github.com/sakura-editor/sakura/pull/718) ([m-tmatma](https://github.com/m-tmatma))
 - \[拾い物です\] 背景画像表示の不透明度を設定出来るように変更 [\#704](https://github.com/sakura-editor/sakura/pull/704) ([ds14050](https://github.com/ds14050))
 - Windows Imaging Component を使って背景画像を読み込み、透過描画対応 [\#683](https://github.com/sakura-editor/sakura/pull/683) ([beru](https://github.com/beru))
 - コマンドアイコンの追加 [\#680](https://github.com/sakura-editor/sakura/pull/680) ([berryzplus](https://github.com/berryzplus))
@@ -89,6 +89,7 @@
 
 **Closed issues:**
 
+- Fix 'Consider using localtime\_r\(...\) instead of localtime\(...\) for improved thread safety.' issue in sakura\_core\CBackupAgent.cpp [\#722](https://github.com/sakura-editor/sakura/issues/722)
 - Chocolatey doxygen package is broken [\#707](https://github.com/sakura-editor/sakura/issues/707)
 - インストーラで「SAKURA EditorでGrep」メニューの追加 にショートカットがない [\#703](https://github.com/sakura-editor/sakura/issues/703)
 - 「簡易リビルド」機能が非推奨になったことへの対応 [\#676](https://github.com/sakura-editor/sakura/issues/676)
@@ -151,6 +152,11 @@
 
 ### その他変更
 
+- ヘルプのバージョンを 2.4.0 に update \(\#713 に追従\) [\#739](https://github.com/sakura-editor/sakura/pull/739) ([m-tmatma](https://github.com/m-tmatma))
+- `};` の前の行の空行を削除する [\#728](https://github.com/sakura-editor/sakura/pull/728) ([m-tmatma](https://github.com/m-tmatma))
+- \(ビルドログの解析スクリプト\) 予約語の type と重複する変数名を使わないようにする [\#727](https://github.com/sakura-editor/sakura/pull/727) ([m-tmatma](https://github.com/m-tmatma))
+- 冗長な空行を削除するスクリプトのバグを修正 [\#725](https://github.com/sakura-editor/sakura/pull/725) ([m-tmatma](https://github.com/m-tmatma))
+- CodeFactor の警告で localtime を使っているという警告を修正する [\#723](https://github.com/sakura-editor/sakura/pull/723) ([m-tmatma](https://github.com/m-tmatma))
 - HTML Help のプロジェクトで alias の指定間違いを修正 [\#717](https://github.com/sakura-editor/sakura/pull/717) ([m-tmatma](https://github.com/m-tmatma))
 - ダイアログのコントロールの見出し文字の見切れを修正 [\#711](https://github.com/sakura-editor/sakura/pull/711) ([beru](https://github.com/beru))
 - Grep に関するメニューにショートカットを指定する [\#705](https://github.com/sakura-editor/sakura/pull/705) ([m-tmatma](https://github.com/m-tmatma))
