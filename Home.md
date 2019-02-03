@@ -42,7 +42,8 @@ master への直 push はしません。できないような設定にしてあ�
 
 ## カスタムフィルタ条件
 
-- [マージ済みの PR で milestone が割り当てられていないもの](https://github.com/sakura-editor/sakura/pulls?q=is%3Apr+no%3Amilestone+is%3Aclosed+review%3Aapproved)
+- [マージ済みの PR で milestone が割り当てられていないもの](https://github.com/sakura-editor/sakura/pulls?utf8=%E2%9C%93&q=is%3Aclosed+is%3Apr+no%3Amilestone+is%3Amerged)
+- [承認済みの PR で milestone が割り当てられていないもの](https://github.com/sakura-editor/sakura/pulls?q=is%3Apr+no%3Amilestone+is%3Aclosed+review%3Aapproved)
 - [クローズ済みの issue で milestone が割り当てられていないもの](https://github.com/sakura-editor/sakura/issues?utf8=%E2%9C%93&q=is:issue+no:milestone+is:closed)
 - [全然更新されていないチケット](https://github.com/sakura-editor/sakura/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-asc)
 - [最近更新されたチケット](https://github.com/sakura-editor/sakura/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
