@@ -1,6 +1,6 @@
 以下、[自動生成された CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) のコピペです。
 
-但し、Issue を除外するために正規表現で `^-.*?[^)]\)\r\n` を除去しています。
+但し、Issue を除外するために正規表現で `^-.*?[^)]\)\n` を除去しています。
 
 ----
 
@@ -22,11 +22,14 @@
 
 ### 機能追加
 
+- Window テキストをCNativeT で取得/設定するユーティリティ関数を追加 [\#776](https://github.com/sakura-editor/sakura/pull/776) ([m-tmatma](https://github.com/m-tmatma))
 - 開いているファイルのフォルダのパスをクリップボードにコピーできるようにする [\#718](https://github.com/sakura-editor/sakura/pull/718) ([m-tmatma](https://github.com/m-tmatma))
+- Common File Dialog の代わりに Common Item Dialog を使用する [\#716](https://github.com/sakura-editor/sakura/pull/716) ([beru](https://github.com/beru))
 - \[拾い物です\] 背景画像表示の不透明度を設定出来るように変更 [\#704](https://github.com/sakura-editor/sakura/pull/704) ([ds14050](https://github.com/ds14050))
 - Windows Imaging Component を使って背景画像を読み込み、透過描画対応 [\#683](https://github.com/sakura-editor/sakura/pull/683) ([beru](https://github.com/beru))
 - コマンドアイコンの追加 [\#680](https://github.com/sakura-editor/sakura/pull/680) ([berryzplus](https://github.com/berryzplus))
 - 「ファイルのプロパティ」ダイアログのエディットコントロールにTabStopを付ける [\#670](https://github.com/sakura-editor/sakura/pull/670) ([beru](https://github.com/beru))
+- HighDPI環境でも正しくアイコンを表示できるようにする [\#631](https://github.com/sakura-editor/sakura/pull/631) ([berryzplus](https://github.com/berryzplus))
 - `ファイルの場所を powershell で開く` に対応する [\#623](https://github.com/sakura-editor/sakura/pull/623) ([m-tmatma](https://github.com/m-tmatma))
 - 管理者としてコマンドプロンプトを開くメニュー項目を追加 [\#618](https://github.com/sakura-editor/sakura/pull/618) ([m-tmatma](https://github.com/m-tmatma))
 - コマンドプロンプトを開くためのメニューを実装 [\#603](https://github.com/sakura-editor/sakura/pull/603) ([m-tmatma](https://github.com/m-tmatma))
@@ -45,6 +48,9 @@
 
 ### バグ修正
 
+- grep で 除外ファイル、除外フォルダが効かない のを修正 [\#758](https://github.com/sakura-editor/sakura/pull/758) ([m-tmatma](https://github.com/m-tmatma))
+- grep で 除外ファイル、除外フォルダが効かない問題を修正するため、除外パターンを指定するコマンドラインを復活する [\#750](https://github.com/sakura-editor/sakura/pull/750) ([m-tmatma](https://github.com/m-tmatma))
+- ウィンドウ一覧画面を開いた後にウィンドウサイズを大きくしてから閉じて開き直すとウィンドウサイズにコントロールが追従していない問題を修正 [\#726](https://github.com/sakura-editor/sakura/pull/726) ([beru](https://github.com/beru))
 - マウスクリックによるキャレット移動が出来なくなる不具合の解消 [\#574](https://github.com/sakura-editor/sakura/pull/574) ([beru](https://github.com/beru))
 - Fix \#539 「Texのファイルで落ちます。」 [\#553](https://github.com/sakura-editor/sakura/pull/553) ([ds14050](https://github.com/ds14050))
 - 英語windowsでメッセージがおかしい件に対処する [\#534](https://github.com/sakura-editor/sakura/pull/534) ([berryzplus](https://github.com/berryzplus))
@@ -61,7 +67,30 @@
 
 ### その他変更
 
+- githash.batでgitを探すようにする [\#794](https://github.com/sakura-editor/sakura/pull/794) ([berryzplus](https://github.com/berryzplus))
+- Feature/workaround for issue398 [\#792](https://github.com/sakura-editor/sakura/pull/792) ([berryzplus](https://github.com/berryzplus))
+- 文字化け対策コメントを除去 [\#791](https://github.com/sakura-editor/sakura/pull/791) ([berryzplus](https://github.com/berryzplus))
+- vs2017ビルド時のビルドログを整理する [\#790](https://github.com/sakura-editor/sakura/pull/790) ([berryzplus](https://github.com/berryzplus))
+- Fix \#781 issue「googletest でテストに失敗しても ビルド結果が失敗にならない」 [\#784](https://github.com/sakura-editor/sakura/pull/784) ([ds14050](https://github.com/ds14050))
+- Fix: missing compile option of test1.exe on MinGW platform. [\#783](https://github.com/sakura-editor/sakura/pull/783) ([ds14050](https://github.com/ds14050))
+- バッファが空の状態で CNativeW::Clear を呼び出したときに落ちる不具合修正 [\#780](https://github.com/sakura-editor/sakura/pull/780) ([m-tmatma](https://github.com/m-tmatma))
+- CNative::Clear の実装を改善 [\#777](https://github.com/sakura-editor/sakura/pull/777) ([m-tmatma](https://github.com/m-tmatma))
+-  chm のビルド前に chm ファイルを削除する  [\#774](https://github.com/sakura-editor/sakura/pull/774) ([m-tmatma](https://github.com/m-tmatma))
+- ツールバーの "Grep" と "アウトライン解析" の間にセパレータを入れる [\#773](https://github.com/sakura-editor/sakura/pull/773) ([m-tmatma](https://github.com/m-tmatma))
+- ツールバー検索ボックスの垂直位置を調整する [\#771](https://github.com/sakura-editor/sakura/pull/771) ([berryzplus](https://github.com/berryzplus))
+- 背景塗りつぶしにPatBltを使う Part2 [\#766](https://github.com/sakura-editor/sakura/pull/766) ([berryzplus](https://github.com/berryzplus))
+- 背景塗りつぶしにPatBltを使う Part1 [\#765](https://github.com/sakura-editor/sakura/pull/765) ([berryzplus](https://github.com/berryzplus))
+- WinMain のコメントを修正する [\#764](https://github.com/sakura-editor/sakura/pull/764) ([m-tmatma](https://github.com/m-tmatma))
+- Copyright を 2019 にする [\#761](https://github.com/sakura-editor/sakura/pull/761) ([m-tmatma](https://github.com/m-tmatma))
+- issue template を追加する [\#757](https://github.com/sakura-editor/sakura/pull/757) ([m-tmatma](https://github.com/m-tmatma))
+- プラグインを列挙して呼び出す同じような記述があちらこちらにあったので、CJackManager::InvokePlugins を追加して使用 [\#755](https://github.com/sakura-editor/sakura/pull/755) ([beru](https://github.com/beru))
+- Revert "grep で 除外ファイル、除外フォルダが効かない問題を修正するため、除外パターンを指定するコマンドラインを復活する" [\#753](https://github.com/sakura-editor/sakura/pull/753) ([m-tmatma](https://github.com/m-tmatma))
+- 新規インストール時に言語設定に英語を適用する処理方法の変更 [\#749](https://github.com/sakura-editor/sakura/pull/749) ([beru](https://github.com/beru))
+- doxygen と cppcheck のインストールを install セクションで行う [\#742](https://github.com/sakura-editor/sakura/pull/742) ([m-tmatma](https://github.com/m-tmatma))
+- 開いているファイル名をクリップボードにコピーする機能をデフォルトでメニューに追加する [\#741](https://github.com/sakura-editor/sakura/pull/741) ([m-tmatma](https://github.com/m-tmatma))
 - ヘルプのバージョンを 2.4.0 に update \(\#713 に追従\) [\#739](https://github.com/sakura-editor/sakura/pull/739) ([m-tmatma](https://github.com/m-tmatma))
+- patchunicode 1006 と 1047 の取り込み [\#738](https://github.com/sakura-editor/sakura/pull/738) ([beru](https://github.com/beru))
+- add CONTRIBUTING.md [\#734](https://github.com/sakura-editor/sakura/pull/734) ([KageShiron](https://github.com/KageShiron))
 - `};` の前の行の空行を削除する [\#728](https://github.com/sakura-editor/sakura/pull/728) ([m-tmatma](https://github.com/m-tmatma))
 - \(ビルドログの解析スクリプト\) 予約語の type と重複する変数名を使わないようにする [\#727](https://github.com/sakura-editor/sakura/pull/727) ([m-tmatma](https://github.com/m-tmatma))
 - 冗長な空行を削除するスクリプトのバグを修正 [\#725](https://github.com/sakura-editor/sakura/pull/725) ([m-tmatma](https://github.com/m-tmatma))
