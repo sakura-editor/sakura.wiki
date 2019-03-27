@@ -6,7 +6,7 @@
 - リリースブランチを作成する
 - バージョン名に " dev" を含まないようにするために `githash.bat` を書き換える
 
-変更しなかった場合↓
+変更しなかった場合⇒ 
 ![2019-03-27_11h32_07](https://user-images.githubusercontent.com/73930/55046182-f56cd900-5083-11e9-948a-df76454b5999.png)
 
 - HTMLヘルプ中のバージョン番号も変更する？ -> https://github.com/sakura-editor/sakura/issues/384
