@@ -4,7 +4,7 @@
     1. [Pull request Guide line](https://github.com/sakura-editor/sakura/wiki/11.SakuraEditor_PRGuide)
     1. [License](https://github.com/sakura-editor/sakura/wiki/License)
     1. Operations
-        1. [リリース時にやること](https://github.com/sakura-editor/sakura/wiki/NextRelease)
+        1. [リリース時にやること](https://github.com/sakura-editor/sakura/wiki/%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%99%82%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8)
         1. [CHANGELOG.mdについて](https://github.com/sakura-editor/sakura/wiki/CHANGELOG.md%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
         1. [kanban](https://github.com/sakura-editor/sakura/wiki/ProjectOperation)
         1. [Troubleshooting](https://github.com/sakura-editor/sakura/wiki/Troubleshooting)
