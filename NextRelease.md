@@ -27,6 +27,7 @@
 ## 関連 Issues
 - [次回リリースのバージョン番号の決定 #71](https://github.com/sakura-editor/sakura/issues/71)
 - [リリースに関して · Issue \#52 · sakura\-editor/management\-forum](https://github.com/sakura-editor/management-forum/issues/52)
+- [開発中のバージョン表記について · Issue \#685 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/issues/685)
 
 ## リリース時期、リリース内容、バージョン番号
 - [#71](https://github.com/sakura-editor/sakura/issues/71) で議論中。
