@@ -3,12 +3,29 @@
 ## 主にやること
 
 - リリースするバージョン名を決める => "v2.4.0-alpha1" など
-- バージョンの変更コミット (いわゆる bump up version number to XXX)
-- タグ打ち
-- CHANGELOG.md 生成と更新(PR)
+- リリースブランチを作成する
+- バージョン名に " dev" を含まないようにするために `githash.bat` を書き換える
+
+変更しなかった場合↓
+![2019-03-27_11h32_07](https://user-images.githubusercontent.com/73930/55046182-f56cd900-5083-11e9-948a-df76454b5999.png)
+
+- HTMLヘルプ中のバージョン番号も変更する？ -> https://github.com/sakura-editor/sakura/issues/384
+
+- `githash.bat` をコミットする
+  - コミットメッセージは "[ci skip] prepare release" のように ここでは ci を省略します。
+
+- CHANGELOG.md の自動生成と更新(PR)
+
+- ここにタグを打ち、push する
+  - AppVeyor でタグによるビルドが行われます。
+
 - リリース物作成
+
 - リリース前の疎通確認
+
 - リリース
+  - タグから GitHub の [Release](https://github.com/sakura-editor/sakura/releases) を作ります。
+
 
 
 ## リリース前の疎通確認方法
