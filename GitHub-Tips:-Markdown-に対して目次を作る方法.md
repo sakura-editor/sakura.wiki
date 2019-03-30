@@ -27,6 +27,6 @@ VSCodeのバージョン1.29.1だと、Markdown TOCで目次つくると、
 autoって文字がごちゃて入ってきて目次がきれいに作れない問題が発生します。
 https://github.com/sakura-editor/management-forum/issues/55
 
-以下でワークアランウンドが提示されています。
-https://github.com/AlanWalk/markdown-toc/issues/65
+以下で回避策(workaround)が提示されています。
 
+https://github.com/AlanWalk/markdown-toc/issues/65#issuecomment-438500104
