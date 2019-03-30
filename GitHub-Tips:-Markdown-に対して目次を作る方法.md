@@ -21,7 +21,7 @@ Visual Studio Code の [Markdown TOC](https://marketplace.visualstudio.com/items
 
 https://qiita.com/bj1024/items/16ec641dc88f74028192
 
-## 注意
+## 不具合情報
 
 VSCodeのバージョン1.29.1だと、Markdown TOCで目次つくると、
 autoって文字がごちゃて入ってきて目次がきれいに作れない問題が発生します。
@@ -30,3 +30,16 @@ https://github.com/sakura-editor/management-forum/issues/55
 以下で回避策(workaround)が提示されています。
 
 https://github.com/AlanWalk/markdown-toc/issues/65#issuecomment-438500104
+
+### 回避策(workaround) 手順
+
+<img width="955" alt="1" src="https://user-images.githubusercontent.com/5567450/55282073-3b75b580-5380-11e9-9287-168d90698130.png">
+
+<img width="1372" alt="2" src="https://user-images.githubusercontent.com/5567450/55282079-50524900-5380-11e9-9eb8-944191087025.png">
+
+<img width="1372" alt="3" src="https://user-images.githubusercontent.com/5567450/55282081-56e0c080-5380-11e9-9309-9b13fef48966.png">
+
+<img width="1372" alt="4" src="https://user-images.githubusercontent.com/5567450/55282084-5cd6a180-5380-11e9-8fe0-d767a62c7e06.png">
+
+
+
