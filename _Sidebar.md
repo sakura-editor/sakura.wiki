@@ -14,6 +14,7 @@
     1. [SourceForgePatches](https://github.com/sakura-editor/sakura/wiki/SourceForgePatches)
     1. [Unicode Literal](https://github.com/sakura-editor/sakura/wiki/UnicodeLiteral)
     1. [x64](https://github.com/sakura-editor/sakura/wiki/x64)
+    1. [azure-pipelinesメモ](https://github.com/sakura-editor/sakura/wiki/azure-pipelines%E3%83%A1%E3%83%A2)
 1. Tips
     1. [Coding Tips](https://github.com/sakura-editor/sakura/wiki/50.CodingTips)
     1. [GitHub Tips](https://github.com/sakura-editor/sakura/wiki/GitHub-Tips)
