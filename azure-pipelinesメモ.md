@@ -1,9 +1,12 @@
 AppVeyor 以外の選択肢として azure-pipelines の導入を進めている。
 
+- https://dev.azure.com/sakuraeditor/sakura
+- ビルドの成果物: https://dev.azure.com/sakuraeditor/sakura/_build?definitionId=3
 
-ビルドの成果物:
-- https://dev.azure.com/sakuraeditor/sakura/_build?definitionId=3
+- 当分の間は appveyor と azure pipelines との併用になると思います(https://github.com/sakura-editor/management-forum/issues/65)
 
+- cppcheck や doxygen の処理を appveyor で実行するのはやめてazure pipelines のみで動かすように考えています。
+これにより appveyor のビルド時間を削減できると考えています。(https://github.com/sakura-editor/sakura/pull/819#issuecomment-478320055)
 
 関連Issue:
 
