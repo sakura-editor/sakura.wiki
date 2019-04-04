@@ -19,3 +19,10 @@ AppVeyor 以外の選択肢として azure-pipelines の導入を進めている
 - [azure\-pipelines のファイルを追加 by m\-tmatma · Pull Request \#819 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/819)
 - [Appveyor 専用の環境変数を汎用的なものに定義しなおす · Issue \#821 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/issues/821)
 - [azure pipelines でインストーラのビルドを行う by m\-tmatma · Pull Request \#826 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/826)
+
+## 関連
+
+* [関連チケット](https://github.com/sakura-editor/sakura/issues?utf8=%E2%9C%93&q=label%3A%22azure+pipelines%22)
+* [関連PR](https://github.com/sakura-editor/sakura/pulls?utf8=✓&q=is%3Apr+label%3A%22azure+pipelines%22)
+
+
