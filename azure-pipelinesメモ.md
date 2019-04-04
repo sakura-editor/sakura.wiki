@@ -1,5 +1,10 @@
 AppVeyor 以外の選択肢として azure-pipelines の導入を進めている。
 
+
+ビルドの成果物:
+- https://dev.azure.com/sakuraeditor/sakura/_build?definitionId=3
+
+
 関連Issue:
 
 - [Azure Pipelines を調査する · Issue \#446 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/issues/446)
