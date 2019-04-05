@@ -52,4 +52,20 @@ AppVeyor 以外の選択肢として azure-pipelines の導入を進めている
 * [関連チケット](https://github.com/sakura-editor/sakura/issues?utf8=%E2%9C%93&q=label%3A%22azure+pipelines%22)
 * [関連PR](https://github.com/sakura-editor/sakura/pulls?utf8=✓&q=is%3Apr+label%3A%22azure+pipelines%22)
 
+## TIPS
+
+### CI の badge の張り付け方
+
+* [Add a CI status badge to your repository](https://docs.microsoft.com/en-us/azure/devops/pipelines/get-started-yaml?view=azure-devops#get-the-status-badge)
+
+### azure pipelines で環境変数の暗号化を行う方法
+
+* [Set and use an encrypted environment variable](https://github.com/Microsoft/azure-pipelines-agent/issues/1982)
+* [Variable Secrets](https://docs.microsoft.com/en-us/azure/devops/pipelines/process/variables?view=azure-devops&tabs=yaml%2Cbatch&viewFallbackFrom=vsts#secret-variables)
+* [Validate contributions from forks](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops#validate-contributions-from-forks)
+
+
+
+
+
 
