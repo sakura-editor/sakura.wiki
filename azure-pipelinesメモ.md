@@ -12,6 +12,33 @@ AppVeyor 以外の選択肢として azure-pipelines の導入を進めている
 > これにより appveyor のビルド時間を削減できると考えています。([#819](https://github.com/sakura-editor/sakura/pull/819#issuecomment-478320055)より)
 
 
+# 個人用環境の作り方
+
+- 自分で検証するために azure-pipelines を使えるようにする手順です。
+- 事前に [sakura-editor/sakura](https://github.com/sakura-editor/sakura) を fork して自分のリポジトリ(例: [takke/sakura](https://github.com/takke/sakura))を作っておく。
+- https://azure.microsoft.com/ja-jp/services/devops/pipelines/ を開き、「Pipelines の使用を無料で開始する」ボタン押下
+
+![2019-04-05_10h26_51](https://user-images.githubusercontent.com/73930/55598806-9bf56000-578f-11e9-9f16-9ea9861e19a5.png)
+
+- Microsoft アカウントでログイン
+- Get started with Azure DevOps で規約に同意して Continue
+
+![2019-04-05_10h27_55](https://user-images.githubusercontent.com/73930/55598833-ac0d3f80-578f-11e9-8581-a9f159178063.png)
+
+- プロジェクトを作る : "my-sakura-editor" など
+- 接続先として GitHub を選ぶ
+
+![2019-04-05_10h30_46](https://user-images.githubusercontent.com/73930/55598850-c5ae8700-578f-11e9-93be-97683f9f7abd.png)
+
+- fork した sakura-editor を選ぶ
+
+![2019-04-05_10h33_36](https://user-images.githubusercontent.com/73930/55598862-db23b100-578f-11e9-877c-2dc1b247d24e.png)
+
+- yaml が表示されるので問題なければ Run する
+
+- 作成したパイプラインが実行される。該当プロジェクトには https://dev.azure.com/(アカウント名)/my-sakura-editor/ のような URL でアクセスできる。
+
+
 # 関連 Issue & PR
 
 - [Azure Pipelines を調査する · Issue \#446 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/issues/446)
