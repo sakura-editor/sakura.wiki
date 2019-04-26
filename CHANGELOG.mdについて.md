@@ -1,6 +1,6 @@
 正式リリースの際に [sakura-editor/sakura/CHANGELOG.md](https://github.com/sakura-editor/sakura/blob/master/CHANGELOG.md) を更新します。
 
-[changelog-sakura](https://github.com/sakura-editor/changelog-sakura) のリポジトリで自動生成される [CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) を元に作成しています。
+[changelog-sakura](https://github.com/sakura-editor/changelog-sakura) のリポジトリで自動生成される [CHANGELOG_without_issues.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) を元に作成しています。
 
 
 # 自動生成とラベル付けについて
@@ -39,9 +39,7 @@
 # リリース時にやること
 
 - 自動生成された CHANGELOG.md をコミットします。基本コピペです。
-- Issue は不要なのでコピペしません。
-  - Issue を除外するために正規表現で `^-.*?[^)]\)\n` を除去しています。
-  - `**Closed issues:**` は不要なので除去しています。
+- Issue は不要なので Issue を除いた `CHANGELOG_without_issues.md` のほうをコピペします。
 - 例えばこんな感じのPRを作ります⇒ [CHANGELOG\.md を追加する by takke · Pull Request \#813 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/813)
 
 
