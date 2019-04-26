@@ -38,14 +38,14 @@ Pull-Request(PR)はソースコードの修正のことを指しています。P
 
 マージ権限のある人でもレビュー内容に自信の無いときには、他の人のレビューを求めることがあります。その場合は、何人かにレビューしてもらって総合的に判断を行っていきましょう。
 
-### master への直接 push はしない
-master への直 push は、できないように設定しています。
-基本的に何か変更するときは Pull request を通して変更を適用します。
-これは現サクラエディタプロジェクトで唯一の明確なポリシーです。
+### master への直接 push はしません
+master への直 push は、できないように設定しています。  
+基本的に何か変更するときは Pull request を通して変更を適用します。  
 
 
 ## 使い勝手の良さそうなカスタムフィルタ条件
-issuesやPull-Requestsの内容は、カスタムフィルタを使って絞り込み表示することができます。使い勝手の良さそうなカスタムフィルタ条件の一部をここで共有しておきます。
+issuesやPull-Requestsの内容は、カスタムフィルタを使って絞り込み表示することができます。  
+使い勝手の良さそうなカスタムフィルタ条件の一部をここで共有しておきます。
 
 - [マージ済みの PR で milestone が割り当てられていないもの](https://github.com/sakura-editor/sakura/pulls?utf8=%E2%9C%93&q=is%3Aclosed+is%3Apr+no%3Amilestone+is%3Amerged)
 - [承認済みの PR で milestone が割り当てられていないもの](https://github.com/sakura-editor/sakura/pulls?q=is%3Apr+no%3Amilestone+is%3Aclosed+review%3Aapproved)
