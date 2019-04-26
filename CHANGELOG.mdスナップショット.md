@@ -1,6 +1,6 @@
 以下、[自動生成された CHANGELOG.md](https://ci.appveyor.com/project/sakuraeditor/changelog-sakura/build/artifacts) のコピペです。
 
-但し、Issue を除外するために正規表現で `^-.*?[^)]\)\n` を除去しています。
+Issue が除外された `CHANGELOG_without_issues.md` のほうを下記に貼り付けています。
 
 ----
 
@@ -10,9 +10,25 @@
 
 [Full Changelog](https://github.com/sakura-editor/sakura/compare/v2.4.0-alpha1...HEAD)
 
+### 機能追加
+
+- 「同名のC/C++ヘッダ\(ソース\)を開く」機能が利用可能か調べる処理で拡張子の確認が行われるように記述追加 [\#812](https://github.com/sakura-editor/sakura/pull/812) ([beru](https://github.com/beru))
+
+### バグ修正
+
+- Vistaスタイルのファイルダイアログでカスタマイズ部分が表示されない場合がある問題の修正 [\#845](https://github.com/sakura-editor/sakura/pull/845) ([beru](https://github.com/beru))
+
+
+
 ### その他変更
 
-- v2.4.0 alpha1 リリース準備 [\#814](https://github.com/sakura-editor/sakura/pull/814) ([takke](https://github.com/takke))
+- readme.md でドキュメントの項目の分類の誤りを修正 [\#861](https://github.com/sakura-editor/sakura/pull/861) ([m-tmatma](https://github.com/m-tmatma))
+- postBuild.bat から失われた build-installer.bat が依存する処理を復元する。 [\#860](https://github.com/sakura-editor/sakura/pull/860) ([ds14050](https://github.com/ds14050))
+- クリーン時に成果物が削除されるようにする [\#858](https://github.com/sakura-editor/sakura/pull/858) ([berryzplus](https://github.com/berryzplus))
+- 1文字の比較で wcsncmp 関数を使うのは止める [\#853](https://github.com/sakura-editor/sakura/pull/853) ([beru](https://github.com/beru))
+- 英単語の綴り間違い修正 [\#849](https://github.com/sakura-editor/sakura/pull/849) ([beru](https://github.com/beru))
+- インストーラの内部の文章の句点を「，．」から「、。」に修正する [\#842](https://github.com/sakura-editor/sakura/pull/842) ([berryzplus](https://github.com/berryzplus))
+- Add tests of IsMailAddress. / IsMailAddress のテストを追加します。 [\#823](https://github.com/sakura-editor/sakura/pull/823) ([ds14050](https://github.com/ds14050))
 
 ## [v2.4.0-alpha1](https://github.com/sakura-editor/sakura/tree/v2.4.0-alpha1) (2019-03-27)
 
@@ -70,14 +86,13 @@
 - SVN Revision 利用箇所を削除し、代わりに GitHash を用いる [\#147](https://github.com/sakura-editor/sakura/pull/147) ([kobake](https://github.com/kobake))
 - タイプ別一覧ダイアログのインポート機能バグ修正 [\#137](https://github.com/sakura-editor/sakura/pull/137) ([berryzplus](https://github.com/berryzplus))
 
-**Closed issues:**
 
 
 ### その他変更
 
 - PR 421 によって導入されたけど revert された IsMailAddress の単体テストを復活する [\#808](https://github.com/sakura-editor/sakura/pull/808) ([m-tmatma](https://github.com/m-tmatma))
 - githash.batでgitを探すようにする [\#794](https://github.com/sakura-editor/sakura/pull/794) ([berryzplus](https://github.com/berryzplus))
-- Feature/workaround for issue398 \(特定のファイルで描画が遅くなる\) [\#792](https://github.com/sakura-editor/sakura/pull/792) ([berryzplus](https://github.com/berryzplus))
+- \#398 に対する回避策 \(特定のファイルで描画が遅くなる\) [\#792](https://github.com/sakura-editor/sakura/pull/792) ([berryzplus](https://github.com/berryzplus))
 - 文字化け対策コメントを除去 [\#791](https://github.com/sakura-editor/sakura/pull/791) ([berryzplus](https://github.com/berryzplus))
 - vs2017ビルド時のビルドログを整理する [\#790](https://github.com/sakura-editor/sakura/pull/790) ([berryzplus](https://github.com/berryzplus))
 - Fix \#781 issue「googletest でテストに失敗しても ビルド結果が失敗にならない」 [\#784](https://github.com/sakura-editor/sakura/pull/784) ([ds14050](https://github.com/ds14050))
