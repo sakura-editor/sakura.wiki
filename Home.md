@@ -4,9 +4,10 @@
 ## 開発に参加する方法
 - [OSDN Forum](https://osdn.net/projects/sakura-editor/forums/) … OSDN(日本のオープンソースソフトウェアサイト)に設置した掲示板です。匿名で書き込みできます。質問や機能要望、バグ報告での利用を想定しています。
 - [Discord](https://discord.gg/MTWB4ut) … チャットルームです。登録に必要なのはメールアドレスだけで、気軽に参加できるチャットルームです。堅苦しい雰囲気が苦手な人にお勧めです。スマホアプリを入れると簡単にアクセスできます。⇒ [iPhone](https://itunes.apple.com/jp/app/discord/id985746746?mt=8) / [android](https://play.google.com/store/apps/details?id=com.discord&hl=ja)
-- [GitHub Issues](https://github.com/sakura-editor/sakura/issues) … GitHubのissue(課題管理システム)です。GitHubのアカウントを作る必要がありますが、GitHubの機能を使って投稿に画面キャプチャやソースコード参照を含めることができます。機能要望や新機能提案、バグ報告での利用を想定しています。
+- [GitHub Issues](https://github.com/sakura-editor/sakura/issues) … GitHubのissues(課題管理システム)です。GitHubのアカウントを作る必要がありますが、GitHubの機能を使って投稿に画面キャプチャやソースコード参照を含めることができます。機能要望や新機能提案、バグ報告での利用を想定しています。
 
-運用ポリシーは特段定めずにやっています。サクラエディタは1998年に開発が始まって以来、数多くの人々によって支えられてきたアプリです。これから先も開かれたアプリであり続けるために、気軽に開発に参加できる枠組みを維持していきたいと考えています(筆者の個人的願望)。みなさまのご参加を心よりお待ちしております。
+運用ポリシーは特段定めずにやっています。サクラエディタは1998年に開発が始まって以来、数多くの人々によって支えられてきたアプリです。これから先も開かれたアプリであり続けるために、気軽に開発に参加できる枠組みを維持していきたいと考えています(筆者の個人的願望)。  
+みなさまのご参加を心よりお待ちしております。
 
 ## 提案・要望等
 サクラエディタへの提案・要望の検討は、[GitHub Issues](https://github.com/sakura-editor/sakura/issues)から始まります。
