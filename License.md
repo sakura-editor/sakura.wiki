@@ -1,9 +1,10 @@
 ## ライセンスについて
 
 サクラエディタ本体は[zlib license](https://ja.wikipedia.org/wiki/Zlib_License)で開発＆配布しています。  
-詳細については[ライセンスファイル](https://github.com/sakura-editor/sakura/blob/master/LICENSE)を確認してください。
+本体ライセンスの詳細については[ライセンスファイル](https://github.com/sakura-editor/sakura/blob/master/LICENSE)を確認してください。
 
-ヘルプは[GFDL](https://ja.wikipedia.org/wiki/GNU_Free_Documentation_License)で作成＆配布しています。
+chmヘルプは[GNU Free Document License](https://ja.wikipedia.org/wiki/GNU_Free_Documentation_License)で作成＆配布しています。  
+ヘルプライセンスの詳細については[ヘルプライセンス](https://sakura-editor.github.io/help/HLP_LISENCE.html)を確認してください。
 
 インストーラーで展開されるファイルには、別ライセンスが含まれています。  
 同梱ファイルの再配布は、各ライセンスに従うようにお願いします。
