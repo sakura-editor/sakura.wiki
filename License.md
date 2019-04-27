@@ -5,8 +5,8 @@
 
 ヘルプは[GFDL](https://ja.wikipedia.org/wiki/GNU_Free_Documentation_License)で作成＆配布しています。
 
-インストーラーに同梱されるキーワードファイルやDLLには、別のライセンスで再配布するファイルが含まれています。  
-同梱ファイルを再配布する場合には、各ライセンスに従って再配布するようにお願いします。
+インストーラーで展開されるファイルには、別ライセンスが含まれています。  
+同梱ファイルの再配布は、各ライセンスに従うようにお願いします。
 
 
 ## 過去の議論
@@ -20,4 +20,4 @@
 
 ## 今後の展開
 
-ヘルプファイルについては、[現在のchm(コンパイル済みHTMLヘルプ)に代えて、モダンなヘルプシステムを用意するための活動](https://github.com/sakura-editor/sakura/issues/492)をしています。その際にヘルプのライセンスを現在の`GNU Free Document License`から`Creative Commons`に変更しようという話があります。
+ヘルプファイルについては、[現在のchm(コンパイル済みHTMLヘルプ)に代えて、モダンなヘルプシステムを用意するための活動](https://github.com/sakura-editor/sakura/issues/492)をしています。その際にヘルプのライセンスを現在の[GNU Free Document License](https://ja.wikipedia.org/wiki/GNU_Free_Documentation_License)から[Creative Commons License](https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%82%B3%E3%83%A2%E3%83%B3%E3%82%BA%E3%83%BB%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9)に変更しようという話があります。
