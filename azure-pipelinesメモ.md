@@ -38,6 +38,8 @@ AppVeyor 以外の選択肢として azure-pipelines の導入を進めている
 
 - 作成したパイプラインが実行される。該当プロジェクトには https://dev.azure.com/(アカウント名)/my-sakura-editor/ のような URL でアクセスできる。
 
+# PR をリビルドしたいとき
+
 - `/AzurePipelines run` というコメントを PR に書くことによって、PR のリビルドができます。
 
   参考
