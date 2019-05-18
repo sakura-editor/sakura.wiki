@@ -40,7 +40,7 @@ AppVeyor 以外の選択肢として azure-pipelines の導入を進めている
 
 # PR をリビルドしたいとき
 
-- `/AzurePipelines run` というコメントを PR に書くことによって、PR のリビルドができます。
+- `/AzurePipelines run` というコメントを PR に書くことによって、PR のリビルドができます。( `/azp run` でも OK )
 
   参考
   * https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers
