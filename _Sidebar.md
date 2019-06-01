@@ -27,3 +27,5 @@
     1. ci
         1. [Appveyor](https://github.com/sakura-editor/sakura/wiki/Appveyor)
         1. [InnoSetup](https://github.com/sakura-editor/sakura/wiki/InnoSetup)
+    1. 仮想マシンのテスト環境
+        1. [英語のテスト環境](https://github.com/sakura-editor/sakura/wiki/%E8%8B%B1%E8%AA%9E%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E7%92%B0%E5%A2%83)
