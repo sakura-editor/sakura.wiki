@@ -3,7 +3,7 @@ Visual Studio Code の [Auto Markdown TOC](https://marketplace.visualstudio.com/
 
 ## メモ
 
-- 紹介するプラグインを [Markdown TOC](https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc) → [Auto Markdown TOC](https://marketplace.visualstudio.com/items?itemName=huntertran.auto-markdown-toc)  に変更 (2019/07/20)
+- **紹介するプラグインを [Markdown TOC](https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc) → [Auto Markdown TOC](https://marketplace.visualstudio.com/items?itemName=huntertran.auto-markdown-toc)  に変更 (2019/07/20)**
 - 古いプラグインに関する情報は [こちら](https://github.com/sakura-editor/sakura/wiki/GitHub-Tips:-Markdown-%E3%81%AB%E5%AF%BE%E3%81%97%E3%81%A6%E7%9B%AE%E6%AC%A1%E3%82%92%E4%BD%9C%E3%82%8B%E6%96%B9%E6%B3%95/dee100bbeda0b4d5478241656303bc3a192a4c6d) を参照
 - 古いプラグインの場合 [VSCodeのバージョン1.29.1 以降で TOC がうまく作れない不具合](https://github.com/sakura-editor/sakura/wiki/GitHub-Tips:-Markdown-%E3%81%AB%E5%AF%BE%E3%81%97%E3%81%A6%E7%9B%AE%E6%AC%A1%E3%82%92%E4%BD%9C%E3%82%8B%E6%96%B9%E6%B3%95/dee100bbeda0b4d5478241656303bc3a192a4c6d#%E4%B8%8D%E5%85%B7%E5%90%88%E6%83%85%E5%A0%B1) があります
 - 参考 https://github.com/sakura-editor/management-forum/issues/55
