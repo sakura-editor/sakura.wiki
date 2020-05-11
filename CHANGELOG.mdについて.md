@@ -28,7 +28,7 @@
         ↓                 【sakura-editor/changelog-sakura リポジトリ】
      ラベル除外、自動分類    [AppVeyor + github-changelog-generator]
         ↓
-    [CHANGELOG_without_issues.md ]
+    [CHANGELOG_without_issues.md]
         ↓
         ↓ リリース時に手動で整形してコミットする
         ↓
