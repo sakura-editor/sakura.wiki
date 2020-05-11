@@ -40,7 +40,7 @@
 
 - 自動生成された `CHANGELOG.md` をコミットします。基本コピペです。
 - Issue は不要なので Issue を除いた `CHANGELOG_without_issues.md` のほうをコピペします。
-- 例えばこんな感じのPRを作ります⇒ [CHANGELOG\.md を追加する by takke · Pull Request \#813 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/813)
+- 例えばこんな感じのPRを作ります⇒ [v2\.4\.0 リリースに伴うCHANGELOG\.md反映 by takke · Pull Request \#1300 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/1300)
 
 
 # CHANGELOG.md スナップショット
