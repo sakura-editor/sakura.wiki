@@ -22,23 +22,23 @@
 | 上記以外のIssue         | Closed issues |
 
 ```
- 【sakura-editor/sakura リポジトリ】                                                  
-    [PR と Issue]                                                                       
-        ↓                                                                              
+ 【sakura-editor/sakura リポジトリ】
+    [PR と Issue]
+        ↓
         ↓                 【sakura-editor/changelog-sakura リポジトリ】
      ラベル除外、自動分類    [AppVeyor + github-changelog-generator]
-        ↓                                                                              
-    [CHANGELOG.md]                                                                      
+        ↓
+    [CHANGELOG_without_issues.md ]
         ↓
         ↓ リリース時に手動で整形してコミットする
         ↓
- 【sakura-editor/sakura リポジトリ】                                                  
+ 【sakura-editor/sakura リポジトリ】
     [CHANGELOG.md]
 ```
 
 # リリース時にやること
 
-- 自動生成された CHANGELOG.md をコミットします。基本コピペです。
+- 自動生成された `CHANGELOG.md` をコミットします。基本コピペです。
 - Issue は不要なので Issue を除いた `CHANGELOG_without_issues.md` のほうをコピペします。
 - 例えばこんな感じのPRを作ります⇒ [CHANGELOG\.md を追加する by takke · Pull Request \#813 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/813)
 
