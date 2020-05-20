@@ -38,9 +38,12 @@
 
 # リリース時にやること
 
-- 自動生成された `CHANGELOG.md` をコミットします。基本コピペです。
-- Issue は不要なので Issue を除いた `CHANGELOG_without_issues.md` のほうをコピペします。
-- 例えばこんな感じのPRを作ります⇒ [v2\.4\.0 リリースに伴うCHANGELOG\.md反映 by takke · Pull Request \#1300 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/1300)
+- タグを打ったあとに、下記を順に行う
+- AppVeyor の https://ci.appveyor.com/project/sakuraeditor/changelog-sakura を開き、`New Build` ボタンを押す。押す権限がない場合は翌朝まで待つ。
+![2020-05-20_11h30_00](https://user-images.githubusercontent.com/73930/82398272-6d1e7400-9a8d-11ea-8ff6-3511f3568641.png)
+- 自動生成された `CHANGELOG_without_issues.md` をダウンロードし、`CHANGELOG.md` にコピペし、コミットする。
+  - ※Issue は不要なので Issue を除いた `CHANGELOG_without_issues.md` のほうをコピペしています。
+- こんな感じのPRを作ります⇒ [v2\.4\.0 リリースに伴うCHANGELOG\.md反映 by takke · Pull Request \#1300 · sakura\-editor/sakura](https://github.com/sakura-editor/sakura/pull/1300)
 
 
 # CHANGELOG.md スナップショット
