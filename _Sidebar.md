@@ -30,3 +30,6 @@
         1. [InnoSetup](https://github.com/sakura-editor/sakura/wiki/InnoSetup)
     1. 仮想マシンのテスト環境
         1. [英語のテスト環境](https://github.com/sakura-editor/sakura/wiki/%E8%8B%B1%E8%AA%9E%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E7%92%B0%E5%A2%83)
+    1. Pull-Requestを簡単にローカルに取得する方法
+        1. [GitHub CLIを使う方法](https://github.com/sakura-editor/sakura/wiki/Pull-Request%E3%82%92%E7%B0%A1%E5%8D%98%E3%81%AB%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AB%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95-GitHub-CLI-%E3%82%92%E4%BD%BF%E3%81%86%E6%96%B9%E6%B3%95)
+        1. [サクラエディタ独自](https://github.com/sakura-editor/sakura/wiki/Pull-Request%E3%82%92%E7%B0%A1%E5%8D%98%E3%81%AB%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AB%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95--%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E7%8B%AC%E8%87%AA)
