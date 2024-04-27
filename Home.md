@@ -36,7 +36,7 @@ Pull-Request(PR)はソースコードの修正のことを指しています。P
 全体的に Pull request 内容に問題がない（マージ可能だと思う）ときには approve 操作を行ってください。「LGTM (Looks good to me)」とか「+1」とか「:+1:(```:+1:```と入力する)」とか「良いと思います！」とかそんな感じのコメントでも良いです。よしなに運用しましょう。
 
 ### マージ権限のある人はできるだけレビューに参加します
-[sakura-developers](https://github.com/orgs/sakura-editor/teams/sakura-developers) に名前のある人がマージ権限を持ちます。
+[sakura-developers](https://github.com/orgs/sakura-editor/people) に名前のある人がマージ権限を持ちます。
 
 マージ権限のある人でもレビュー内容に自信の無いときには、他の人のレビューを求めることがあります。その場合は、何人かにレビューしてもらって総合的に判断を行っていきましょう。
 
