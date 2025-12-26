@@ -28,6 +28,7 @@
 - [CMake](https://cmake.org/cmake/help/v3.15/) … GoogleTest のビルドに必要なツールです。Visual Studioに同梱されています。とくにこだわりがなければ Visual Studio に同梱されるバージョンを利用してください。
 - [Ninja](https://ninja-build.org/) … GoogleTest のビルドに必要なツールです。Visual Studioに同梱されています。とくにこだわりがなければ Visual Studio に同梱されるバージョンを利用してください。
 - [7-zip](https://www.7-zip.org/) … zipフォーマットの圧縮解凍ツールです。Windowsに標準搭載されるzipユーティリティよりも高速に動作します。ビルド用スクリプトで正規表現ライブラリのアーカイブを解凍するために利用しています。
+- [PowerShell](https://github.com/PowerShell/PowerShell) … コマンドプロンプト後継のCLIです。
 
 
 ----
